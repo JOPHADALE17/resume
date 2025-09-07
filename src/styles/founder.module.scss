@@ -1,0 +1,12 @@
+.founder {
+  height: auto; // h-screen equivalent
+  display: flex;
+  flex-direction: row; // flex-row equivalent
+  background: linear-gradient(
+    to bottom right,
+    #008b8b,
+    #002478
+  ); // bg-gradient-to-br equivalent
+  color: white; // text-white equivalent
+  overflow-y: auto;
+}

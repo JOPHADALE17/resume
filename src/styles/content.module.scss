@@ -1,0 +1,56 @@
+.cards {
+  background: rgba(255, 255, 255, 0.071);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: clamp(1rem, 2vw, 1.25rem);
+  width: 100%;
+  max-width: 600px; // prevent cards from becoming too wide on big screens
+  margin: 0 auto; // center the cards
+}
+
+.profileImg {
+  width: clamp(80px, 20vw, 100px);
+  height: clamp(80px, 20vw, 100px);
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.profileName {
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  font-weight: 600;
+}
+
+.skillsSection {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap; // Allow wrapping if needed on small screens
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin-top: clamp(1rem, 2vw, 1.5rem);
+
+  h1 {
+    margin-bottom: clamp(0.5rem, 1vw, 0.75rem);
+  }
+}
+
+.experienceSection {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin-top: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid rgba(255, 255, 255, 0.527);
+  border-radius: 16px;
+  padding: clamp(1rem, 2vw, 1.25rem);
+  h1 {
+    margin-bottom: clamp(0.5rem, 1vw, 0.75rem);
+  }
+}
+.profileSchoolDetails {
+  font-size: small;
+}
+.profileDetails {
+  font-size: 0.875rem;
+}
